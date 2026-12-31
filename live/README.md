@@ -1,0 +1,1 @@
+The server behind [Odak Canlı](https://huggingface.co/spaces/ysfztp/odak-live), a Hugging Face Space on ZeroGPU: it serves the Odak page and reads a visitor's sentence through all 36 layers (`/trace`). The page itself (`page/`) lives in the Space and is not part of this repository. Sentences are not stored.
