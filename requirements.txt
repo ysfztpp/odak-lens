@@ -1,0 +1,7 @@
+torch
+transformers>=5
+accelerate
+bitsandbytes
+safetensors
+huggingface_hub
+pyarrow

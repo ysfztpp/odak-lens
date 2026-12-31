@@ -1,0 +1,15 @@
+Odak
+Copyright 2026 Yusuf Öztop
+https://huggingface.co/ysfztp/odak-bilge-lenses
+
+Built with Bilge — https://bilge.gov.tr/license
+Bilge ile geliştirilmiştir.
+
+The code in this repository is licensed under the Apache License 2.0.
+
+Not covered by that license: the name Odak, its logo, the design and texts of the demo page, and the pictures in
+assets/. Copyright 2026 Yusuf Öztop, all rights reserved.
+
+The lens weights are published separately on Hugging Face under the Bilge Community License 1.0. Bilge-9B-base is
+developed by TÜBİTAK BİLGEM and is not part of this repository. Odak is an independent project. It is not affiliated
+with, endorsed, approved, tested, certified or validated by TÜBİTAK or TÜBİTAK BİLGEM.

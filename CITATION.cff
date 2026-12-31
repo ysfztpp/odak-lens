@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use Odak, please cite it as below.
+type: software
+title: "Odak: Tuned Lenses for Bilge-9B-base"
+version: "1.0"
+date-released: 2026-12-31
+authors:
+  - family-names: Öztop
+    given-names: Yusuf
+    affiliation: Boğaziçi University
+    orcid: https://orcid.org/0009-0002-3764-5673
+license: Apache-2.0
+url: https://huggingface.co/ysfztp/odak-bilge-lenses
+keywords: [tuned lens, logit lens, interpretability, Turkish, multilingual language models]
