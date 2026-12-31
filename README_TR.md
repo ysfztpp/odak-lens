@@ -6,6 +6,10 @@
 
 [![Odak sayfası: yarım bırakılmış bir cümle, modelin tamamladığı kelime ve 36 katman için 36 sütun](assets/odak-tr.png)](https://huggingface.co/spaces/ysfztp/odak)
 
+47 saniyelik tanıtım videosu:
+
+https://github.com/user-attachments/assets/90afe58d-9dc2-45ca-a910-c13032cb768d
+
 ## Bu depoda neler var?
 
 | | |
