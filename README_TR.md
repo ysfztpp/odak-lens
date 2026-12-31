@@ -35,7 +35,7 @@ python example.py "Karnım çok"
 - Ayarlı mercek modelin son tahminine yaklaşmak üzere eğitilir. Bu yüzden ara katmanlardaki başka bir dilin izini azaltabilir. Logit merceğiyle de kontrol edin (`logit_lens=True`).
 - Gösterilen tahminler model çıktısıdır; hatalı olabilir.
 
-Yöntem, bütün ölçümler ve sınırlılıklar [model sayfasında](https://huggingface.co/ysfztp/odak-bilge-lenses). Atıf bilgisi [CITATION.cff](CITATION.cff) dosyasında.
+Yöntem, bütün ölçümler ve sınırlılıklar [model sayfasında](https://huggingface.co/ysfztp/odak-bilge-lenses). Atıf: [CITATION.cff](CITATION.cff), DOI [10.5281/zenodo.25833097](https://doi.org/10.5281/zenodo.25833097).
 
 ## Lisans
 

@@ -3,6 +3,7 @@ message: If you use Odak, please cite it as below.
 type: software
 title: "Odak: Tuned Lenses for Bilge-9B-base"
 version: "1.0"
+doi: 10.5281/zenodo.25833097
 date-released: 2026-12-31
 authors:
   - family-names: Öztop

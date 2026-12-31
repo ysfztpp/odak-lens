@@ -55,6 +55,7 @@ The [model page](https://huggingface.co/ysfztp/odak-bilge-lenses/blob/main/READM
   title   = {Odak: Tuned Lenses for Bilge-9B-base},
   year    = {2026},
   version = {1.0},
+  doi     = {10.5281/zenodo.25833097},
   url     = {https://huggingface.co/ysfztp/odak-bilge-lenses}
 }
 ```
