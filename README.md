@@ -8,6 +8,10 @@
 
 *"It will be very cold tomorrow, so take a thick …": the model leans towards a blanket (battaniye) before it settles on a coat (mont).*
 
+A 47-second introduction, in Turkish:
+
+https://github.com/user-attachments/assets/90afe58d-9dc2-45ca-a910-c13032cb768d
+
 ## What is in here
 
 | | |
