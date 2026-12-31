@@ -1,0 +1,159 @@
+{
+ "question": "How much do the guesses move when Bilge-9B-base is loaded differently from the original run (8-bit, other parts in float16)?",
+ "data": "ten example sentences from the Odak page, 310 tokens; one cell = one token position at one layer (0-35), read through one lens",
+ "measures": {
+  "same_top_guess": "share of cells whose most likely token is the same as in the original run",
+  "same_top_guess_when_confident": "the same, only for cells where the original top guess had a probability of at least 0.25",
+  "mean_shift": "mean absolute change in the probability of the original top guess"
+ },
+ "loaded_as": {
+  "8-bit, other parts in float16 (as in training; the card's example)": {
+   "models_own_answer_same": "10 of 10",
+   "lenses": {
+    "logit": {
+     "cells": 11160,
+     "same_top_guess": 0.9996,
+     "confident_cells": 10023,
+     "same_top_guess_when_confident": 0.9998,
+     "mean_shift": 0.0004,
+     "mean_shift_when_confident": 0.0004
+    },
+    "mix": {
+     "cells": 11160,
+     "same_top_guess": 0.9777,
+     "confident_cells": 5281,
+     "same_top_guess_when_confident": 0.9996,
+     "mean_shift": 0.0024,
+     "mean_shift_when_confident": 0.0029
+    },
+    "tr": {
+     "cells": 11160,
+     "same_top_guess": 0.9914,
+     "confident_cells": 6727,
+     "same_top_guess_when_confident": 0.9981,
+     "mean_shift": 0.0018,
+     "mean_shift_when_confident": 0.0021
+    },
+    "en": {
+     "cells": 11160,
+     "same_top_guess": 0.9819,
+     "confident_cells": 5213,
+     "same_top_guess_when_confident": 0.9983,
+     "mean_shift": 0.0021,
+     "mean_shift_when_confident": 0.0025
+    }
+   }
+  },
+  "8-bit, other parts in bfloat16 (what you get without dtype)": {
+   "models_own_answer_same": "10 of 10",
+   "lenses": {
+    "logit": {
+     "cells": 11160,
+     "same_top_guess": 0.9731,
+     "confident_cells": 10023,
+     "same_top_guess_when_confident": 0.9885,
+     "mean_shift": 0.0148,
+     "mean_shift_when_confident": 0.0143
+    },
+    "mix": {
+     "cells": 11160,
+     "same_top_guess": 0.9413,
+     "confident_cells": 5281,
+     "same_top_guess_when_confident": 0.9909,
+     "mean_shift": 0.0127,
+     "mean_shift_when_confident": 0.0175
+    },
+    "tr": {
+     "cells": 11160,
+     "same_top_guess": 0.953,
+     "confident_cells": 6727,
+     "same_top_guess_when_confident": 0.9893,
+     "mean_shift": 0.0166,
+     "mean_shift_when_confident": 0.0204
+    },
+    "en": {
+     "cells": 11160,
+     "same_top_guess": 0.9452,
+     "confident_cells": 5213,
+     "same_top_guess_when_confident": 0.9875,
+     "mean_shift": 0.0143,
+     "mean_shift_when_confident": 0.0205
+    }
+   }
+  },
+  "full precision, bfloat16": {
+   "models_own_answer_same": "10 of 10",
+   "lenses": {
+    "logit": {
+     "cells": 11160,
+     "same_top_guess": 0.9659,
+     "confident_cells": 10023,
+     "same_top_guess_when_confident": 0.9839,
+     "mean_shift": 0.019,
+     "mean_shift_when_confident": 0.0182
+    },
+    "mix": {
+     "cells": 11160,
+     "same_top_guess": 0.9189,
+     "confident_cells": 5281,
+     "same_top_guess_when_confident": 0.9843,
+     "mean_shift": 0.017,
+     "mean_shift_when_confident": 0.0233
+    },
+    "tr": {
+     "cells": 11160,
+     "same_top_guess": 0.9412,
+     "confident_cells": 6727,
+     "same_top_guess_when_confident": 0.9865,
+     "mean_shift": 0.0237,
+     "mean_shift_when_confident": 0.0288
+    },
+    "en": {
+     "cells": 11160,
+     "same_top_guess": 0.9231,
+     "confident_cells": 5213,
+     "same_top_guess_when_confident": 0.9839,
+     "mean_shift": 0.0183,
+     "mean_shift_when_confident": 0.026
+    }
+   }
+  },
+  "full precision, float16": {
+   "models_own_answer_same": "10 of 10",
+   "lenses": {
+    "logit": {
+     "cells": 11160,
+     "same_top_guess": 0.9655,
+     "confident_cells": 10023,
+     "same_top_guess_when_confident": 0.9833,
+     "mean_shift": 0.0188,
+     "mean_shift_when_confident": 0.0179
+    },
+    "mix": {
+     "cells": 11160,
+     "same_top_guess": 0.918,
+     "confident_cells": 5281,
+     "same_top_guess_when_confident": 0.9833,
+     "mean_shift": 0.0169,
+     "mean_shift_when_confident": 0.0231
+    },
+    "tr": {
+     "cells": 11160,
+     "same_top_guess": 0.9416,
+     "confident_cells": 6727,
+     "same_top_guess_when_confident": 0.986,
+     "mean_shift": 0.0234,
+     "mean_shift_when_confident": 0.0285
+    },
+    "en": {
+     "cells": 11160,
+     "same_top_guess": 0.9226,
+     "confident_cells": 5213,
+     "same_top_guess_when_confident": 0.9843,
+     "mean_shift": 0.0181,
+     "mean_shift_when_confident": 0.0257
+    }
+   }
+  }
+ }
+}
